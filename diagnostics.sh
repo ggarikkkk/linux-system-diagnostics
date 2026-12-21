@@ -24,7 +24,7 @@ cpu_info(){
 	printf '\n' 
 	ps -eo pid,user,%cpu,%mem,stat,comm --sort=-%cpu | head -6
 }	
-	
+#RAM operating status
 ram_info(){
     printf '\n'
     free -h | awk '
