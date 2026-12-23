@@ -89,6 +89,10 @@ network_info(){
     printf '\n'
 	printf 'Routing table:\n'
 	ip route
+	printf '\n'
+	printf 'Listening ports:\n'
+	ss -tlnup
+	
 }
 
 system_info
