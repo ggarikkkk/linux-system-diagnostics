@@ -83,10 +83,12 @@ logs_info(){
 
 network_info(){
 	printf '\n'
-	section "NETWORK"
-	printf 'Netowrk interfaces: %s\n' "$(ip -br a)"
-	printf '\n'
-	printf 'Routing rable: %s\n' "$(ip r)"
+    section "NETWORK"
+	printf 'Network interfaces:\n'	    
+	ip -br a
+    printf '\n'
+	printf 'Routing table:\n'
+	ip route
 }
 
 system_info
