@@ -81,9 +81,18 @@ logs_info(){
 	fi
 }
 
+network_info(){
+	printf '\n'
+	section "NETWORK"
+	ip -br a
+	printf '\n'
+	ip route
+}
+
 system_info
 cpu_info
 ram_info
 disk_info
 systemd_info
 logs_info
+network_info
