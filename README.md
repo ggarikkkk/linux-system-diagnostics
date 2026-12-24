@@ -7,7 +7,7 @@ collect system information and perform basic diagnostics.
 
 ## Features
 
--CPU diagnostics
+- CPU diagnostics
 - RAM diagnostics
 - Network information
 - Disk usage information
